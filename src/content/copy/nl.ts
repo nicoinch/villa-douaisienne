@@ -6,7 +6,7 @@ export const nl: Copy = {
   meta: {
     title: 'Villa Douaisienne · Vakantiehuis 10 personen in Douai, Frankrijk',
     description:
-      'Vakantiewoning in Douai (Noord-Frankrijk): 5 slaapkamers, 2 badkamers, slaapt tot 10 gasten. Privéterras, snelle wifi, gratis parkeren, zelf inchecken. Ideaal voor families, groepen en zakenverblijven. Boek via Airbnb.',
+      'Vakantiewoning in Douai (Noord-Frankrijk): 5 slaapkamers, 2 doucheruimtes, slaapt tot 10 gasten. Privéterras, snelle wifi, gratis parkeren, zelf inchecken. Ideaal voor families, groepen en zakenverblijven. Boek via Airbnb.',
     ogAlt: 'Eetkamer van Villa Douaisienne met tafel voor acht personen',
   },
   nav: {
@@ -35,7 +35,7 @@ export const nl: Copy = {
     items: [
       { icon: '👥', label: '10 gasten' },
       { icon: '🛏️', label: '5 slaapkamers' },
-      { icon: '🚿', label: '2 badkamers' },
+      { icon: '🚿', label: '2 doucheruimtes' },
       { icon: '📍', label: 'Centrum' },
       { icon: '🌿', label: 'Privéterras' },
       { icon: '📶', label: 'Snelle wifi' },
@@ -46,7 +46,7 @@ export const nl: Copy = {
     title: 'Welkom in Villa Douaisienne',
     paragraphs: [
       'In het hart van Douai is Villa Douaisienne een charmant en licht stadshuis, gemaakt voor groepen, families en vriendenvakanties.',
-      'Met 5 slaapkamers, 2 badkamers en een privéterras biedt het comfortabel plaats aan 10 gasten. Winkels, restaurants, cafés en historische bezienswaardigheden zijn allemaal op loopafstand.',
+      'Met 5 slaapkamers, 2 doucheruimtes en een privéterras biedt het comfortabel plaats aan 10 gasten. Winkels, restaurants, cafés en historische bezienswaardigheden zijn allemaal op loopafstand.',
       'Of het nu gaat om een weekend met vrienden, een familievakantie of een zakenreis: Villa Douaisienne biedt de perfecte balans tussen ligging, comfort en rust — een echt thuis in Douai.',
     ],
     bullets: [
@@ -74,12 +74,13 @@ export const nl: Copy = {
     eyebrow: 'Voorzieningen',
     title: 'Alles wat je nodig hebt om je thuis te voelen',
     groups: [
-      { title: 'Slaapkamer & linnen', items: ['Wasmachine', 'Beddengoed voorzien', 'Kleerhangers', 'Droogrek', 'Verduisterende gordijnen', 'Kledingkast'] },
-      { title: 'Badkamer', items: ['Haardroger', 'Warm water', '2 badkamers'] },
-      { title: 'Keuken & eten', items: ['Volledig uitgeruste keuken', 'Oven & kookplaat', 'Magnetron', 'Vaatwasser', 'Koelkast', 'Espressomachine', 'Waterkoker', 'Servies & bestek', 'Wijnglazen', 'Eettafel'] },
+      { title: 'Slaapkamer & linnen', items: ['Beddengoed voorzien', 'Kleerhangers', 'Verduisterende gordijnen', 'Kledingkast', 'Bureau en stoel'] },
+      { title: 'Baby\'s & kinderen', items: ['2 campingbedjes', 'Babybadje'] },
+      { title: 'Doucheruimte', items: ['Haardroger', 'Warm water', '2 doucheruimtes'] },
+      { title: 'Keuken & eten', items: ['Volledig uitgeruste keuken', 'Oven & kookplaat', 'Magnetron', 'Vaatwasser', 'Koelkast', 'Was-droogcombinatie', 'Espressomachine', 'Filterkoffiezetapparaat', 'Waterkoker', 'Broodrooster', 'Servies & bestek', 'Water-, wijn-, champagne- en bierglazen', 'Eettafel'] },
       { title: 'Connectiviteit & entertainment', items: ['Snelle wifi', 'Aparte werkplek', 'Televisie'] },
       { title: 'Buiten', items: ['Privé omheind terras & binnenplaats', 'Tuinmeubilair', 'Buiten eetruimte'] },
-      { title: 'Toegang & parkeren', items: ['Zelf inchecken met digicode', 'Privé ingang', 'Gratis parkeren op straat', 'Wasserette in de buurt'] },
+      { title: 'Toegang & parkeren', items: ['Zelf inchecken met digicode', 'Privé ingang', 'Gratis parkeerplaats voor de woning', 'Gratis parkeren op straat', 'Gratis Évéole-bushalte op 10 m', 'Wasserette in de buurt'] },
       { title: 'Comfort', items: ['Centrale verwarming (thermostaat 19°C)', 'Langere verblijven toegestaan (28+ dagen)'] },
     ],
   },
@@ -96,9 +97,11 @@ export const nl: Copy = {
     eyebrow: 'Locatie',
     title: 'Rue du Kiosque, Douai',
     intro:
-      "Villa Douaisienne ligt aan de Rue du Kiosque in een rustige woonwijk van Douai, met een supermarkt recht tegenover de woning. De Place d'Armes, het belfort en de restaurants in het centrum zijn op minder dan tien minuten lopen. Het volledige adres en de toegangscode worden gedeeld zodra je boeking bevestigd is.",
+      "Villa Douaisienne ligt aan de Rue du Kiosque in een rustige woonwijk van Douai, met een supermarkt, verschillende winkels en een bakker (2 min lopen) op een paar stappen afstand. Een halte van de gratis stadsbus Évéole ligt op 10 meter van de deur, waardoor het centrum zonder auto bereikbaar is. De Place d'Armes, het belfort en de restaurants in het centrum zijn op minder dan tien minuten lopen. Het volledige adres en de toegangscode worden gedeeld zodra je boeking bevestigd is.",
     pois: [
-      { label: 'Supermarkt (tegenover het huis)', distance: '< 1 min lopen' },
+      { label: 'Supermarkt & winkels (tegenover het huis)', distance: '< 1 min lopen' },
+      { label: 'Gratis Évéole-bushalte', distance: '10 m van de deur' },
+      { label: 'Bakker', distance: '2 min lopen' },
       { label: "Place d'Armes & restaurants", distance: '9 min lopen' },
       { label: 'Belfort van Douai (UNESCO)', distance: '10 min lopen' },
       { label: 'Station Douai', distance: '22 min lopen' },
@@ -112,9 +115,9 @@ export const nl: Copy = {
     title: 'Een verblijf zonder verrassingen',
     items: [
       { icon: '🔐', title: 'Zelf inchecken', body: 'Check-in & check-out met digicode binnen de tijden op de Airbnb-advertentie.' },
-      { icon: '🚗', title: 'Gratis parkeren', body: 'Gratis parkeren op straat in de buurt (meestal makkelijk te vinden).' },
+      { icon: '🚗', title: 'Gratis parkeren', body: 'Een gratis parkeerplaats voor de woning, plus gratis parkeren op straat in de buurt indien nodig.' },
       { icon: '🏠', title: 'Stadswoning', body: 'Huis met meerdere verdiepingen en trappen (niet geschikt voor beperkte mobiliteit).' },
-      { icon: '🔕', title: 'Rustige buurt', body: 'Feesten en geluidsoverlast zijn niet toegestaan, uit respect voor de buren.' },
+      { icon: '🔕', title: 'Rustige buurt', body: 'Feesten, geluidsoverlast en commerciële of film-opnames zijn niet toegestaan, uit respect voor de buren en de woning.' },
       { icon: '🚭', title: 'Rookvrij', body: 'Volledig rookvrij, ook binnen.' },
       { icon: '🌡️', title: 'Verwarming', body: 'Centrale thermostaat ingesteld op 19°C voor optimaal comfort.' },
     ],
@@ -126,11 +129,11 @@ export const nl: Copy = {
     items: [
       {
         q: 'Voor hoeveel personen is Villa Douaisienne geschikt?',
-        a: 'Villa Douaisienne biedt plaats aan maximaal 10 gasten, verdeeld over 5 slaapkamers en 2 badkamers. Ideaal voor grote gezinnen, vriendengroepen en teams op zakenreis.',
+        a: 'Villa Douaisienne biedt plaats aan maximaal 10 gasten, verdeeld over 5 slaapkamers en 2 doucheruimtes. Ideaal voor grote gezinnen, vriendengroepen en teams op zakenreis.',
       },
       {
         q: 'Waar ligt het huis precies in Douai?',
-        a: 'Villa Douaisienne ligt aan de Rue du Kiosque, in een rustige woonwijk van Douai (postcode 59500). Een supermarkt ligt recht tegenover de woning, en de Place d\'Armes, het belfort en de restaurants in het centrum zijn op minder dan tien minuten lopen. Het volledige adres en de toegangscode worden gedeeld zodra je Airbnb-boeking bevestigd is.',
+        a: 'Villa Douaisienne ligt aan de Rue du Kiosque, in een rustige woonwijk van Douai (postcode 59500). Een supermarkt, verschillende winkels en een bakker (2 min lopen) liggen vlakbij, en een gratis Évéole-bushalte is slechts 10 meter van de deur. De Place d\'Armes, het belfort en de restaurants in het centrum zijn op minder dan tien minuten lopen. Het volledige adres en de toegangscode worden gedeeld zodra je Airbnb-boeking bevestigd is.',
       },
       {
         q: 'Hoe werkt het inchecken en wat zijn de tijden?',
@@ -138,11 +141,11 @@ export const nl: Copy = {
       },
       {
         q: 'Is er parkeergelegenheid in de buurt?',
-        a: 'Gratis parkeren op straat is mogelijk in de buurt, afhankelijk van de beschikbaarheid. Meestal is er makkelijk een plek te vinden vlak bij de woning.',
+        a: 'Ja: er is een gratis parkeerplaats gereserveerd voor de woning. Voor extra voertuigen is er gratis parkeren op straat in de omliggende straten.',
       },
       {
         q: 'Is Villa Douaisienne geschikt voor gezinnen met kinderen?',
-        a: 'Ja. Met 5 slaapkamers over meerdere verdiepingen, 2 badkamers, een grote eettafel en een omheind privéterras is de woning zeer geschikt voor gezinnen. Let op: het huis heeft trappen tussen de verdiepingen, wat minder geschikt kan zijn voor hele jonge kinderen of gasten met beperkte mobiliteit.',
+        a: 'Ja. Met 5 slaapkamers over meerdere verdiepingen, 2 doucheruimtes, een grote eettafel en een omheind privéterras is de woning zeer geschikt voor gezinnen. Twee campingbedjes en een babybadje zijn ook beschikbaar. Let op: het huis heeft trappen tussen de verdiepingen, wat minder geschikt kan zijn voor hele jonge kinderen of gasten met beperkte mobiliteit.',
       },
       {
         q: 'Is de wifi snel genoeg om te thuiswerken?',

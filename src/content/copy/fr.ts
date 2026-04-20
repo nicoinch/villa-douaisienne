@@ -6,7 +6,7 @@ export const fr: Copy = {
   meta: {
     title: 'Villa Douaisienne · Location maison 10 personnes à Douai (59500)',
     description:
-      "Location saisonnière à Douai : villa 5 chambres, 2 salles de bain, jusqu'à 10 voyageurs. Terrasse privée, Wi-Fi rapide, parking gratuit, arrivée autonome. Idéal familles, groupes et séjours professionnels. Réservez sur Airbnb.",
+      "Location saisonnière à Douai : villa 5 chambres, 2 salles de douche, jusqu'à 10 voyageurs. Terrasse privée, Wi-Fi rapide, parking gratuit, arrivée autonome. Idéal familles, groupes et séjours professionnels. Réservez sur Airbnb.",
     ogAlt: 'Salle à manger de la Villa Douaisienne avec table pour 8 personnes',
   },
   nav: {
@@ -35,7 +35,7 @@ export const fr: Copy = {
     items: [
       { icon: '👥', label: '10 voyageurs' },
       { icon: '🛏️', label: '5 chambres' },
-      { icon: '🚿', label: '2 salles de bain' },
+      { icon: '🚿', label: '2 salles de douche' },
       { icon: '📍', label: 'Centre-ville' },
       { icon: '🌿', label: 'Terrasse privée' },
       { icon: '📶', label: 'Wi-Fi rapide' },
@@ -46,7 +46,7 @@ export const fr: Copy = {
     title: 'Bienvenue à la Villa Douaisienne',
     paragraphs: [
       "Située en plein centre de Douai, la Villa Douaisienne est une maison de ville charmante et lumineuse, pensée pour les groupes, les familles et les séjours entre amis.",
-      "Avec ses 5 chambres, ses 2 salles de bain et sa terrasse privée, elle accueille confortablement jusqu'à 10 voyageurs. Les commerces, restaurants, cafés et monuments historiques sont accessibles à pied.",
+      "Avec ses 5 chambres, ses 2 salles de douche et sa terrasse privée, elle accueille confortablement jusqu'à 10 voyageurs. Les commerces, restaurants, cafés et monuments historiques sont accessibles à pied.",
       "Que ce soit pour un week-end entre amis, un séjour familial ou un déplacement professionnel, la Villa Douaisienne offre le parfait équilibre entre emplacement, confort et tranquillité — un vrai chez-vous à Douai.",
     ],
     bullets: [
@@ -80,15 +80,19 @@ export const fr: Copy = {
     groups: [
       {
         title: 'Chambre & linge',
-        items: ['Lave-linge', 'Linge de lit fourni', 'Cintres', 'Étendoir à linge', 'Stores occultants', 'Armoire / rangement'],
+        items: ['Linge de lit fourni', 'Cintres', 'Rideaux occultants', 'Armoire / rangement', 'Bureau et chaise'],
       },
       {
-        title: 'Salle de bain',
-        items: ['Sèche-cheveux', 'Eau chaude', '2 salles de bain'],
+        title: 'Bébés & enfants',
+        items: ['2 lits bébé', 'Baignoire bébé'],
+      },
+      {
+        title: 'Salle de douche',
+        items: ['Sèche-cheveux', 'Eau chaude', '2 salles de douche'],
       },
       {
         title: 'Cuisine & repas',
-        items: ['Cuisine entièrement équipée', 'Four & plaques de cuisson', 'Four à micro-ondes', 'Lave-vaisselle', 'Réfrigérateur', 'Machine à expresso', 'Bouilloire électrique', 'Vaisselle & couverts', 'Verres à vin', 'Table à manger'],
+        items: ['Cuisine entièrement équipée', 'Four & plaques de cuisson', 'Four à micro-ondes', 'Lave-vaisselle', 'Réfrigérateur', 'Lave-linge séchant', 'Machine à expresso', 'Cafetière à filtre', 'Bouilloire électrique', 'Grille-pain', 'Vaisselle & couverts', 'Verres à eau, vin, champagne, bière…', 'Table à manger'],
       },
       {
         title: 'Connectivité & divertissement',
@@ -100,7 +104,7 @@ export const fr: Copy = {
       },
       {
         title: 'Accès & stationnement',
-        items: ['Arrivée autonome par digicode', 'Entrée privée', 'Stationnement gratuit dans la rue', 'Laverie automatique à proximité'],
+        items: ['Arrivée autonome par digicode', 'Entrée privée', 'Place gratuite devant le logement', 'Stationnement libre dans la rue', 'Bus gratuit Évéole à 10 m', 'Laverie automatique à proximité'],
       },
       {
         title: 'Confort',
@@ -130,9 +134,11 @@ export const fr: Copy = {
     eyebrow: 'Emplacement',
     title: 'Rue du Kiosque, à Douai',
     intro:
-      "La Villa Douaisienne se trouve rue du Kiosque, dans un quartier calme et résidentiel de Douai, avec un supermarché juste en face. La Place d'Armes, le Beffroi et les restaurants du centre-ville sont à moins de 10 minutes à pied. L'adresse complète et le code d'accès vous sont communiqués après confirmation de la réservation.",
+      "La Villa Douaisienne se trouve rue du Kiosque, dans un quartier calme et résidentiel de Douai, avec un supermarché, plusieurs commerces et une boulangerie à deux pas. Un arrêt du bus gratuit Évéole se trouve à 10 mètres de la porte, ce qui rend le centre-ville accessible sans voiture. La Place d'Armes, le Beffroi et les restaurants du centre sont à moins de 10 minutes à pied. L'adresse complète et le code d'accès vous sont communiqués après confirmation de la réservation.",
     pois: [
-      { label: 'Supermarché (en face du logement)', distance: '< 1 min à pied' },
+      { label: 'Supermarché & commerces (en face du logement)', distance: '< 1 min à pied' },
+      { label: 'Arrêt de bus gratuit Évéole', distance: '10 m de la porte' },
+      { label: 'Boulangerie', distance: '2 min à pied' },
       { label: "Place d'Armes & restaurants", distance: '9 min à pied' },
       { label: 'Beffroi de Douai (UNESCO)', distance: '10 min à pied' },
       { label: 'Gare SNCF de Douai', distance: '22 min à pied' },
@@ -146,9 +152,9 @@ export const fr: Copy = {
     title: 'Votre séjour en toute sérénité',
     items: [
       { icon: '🔐', title: 'Arrivée autonome', body: 'Check-in & check-out par digicode, aux horaires de l\'annonce Airbnb.' },
-      { icon: '🚗', title: 'Parking gratuit', body: 'Stationnement libre dans la rue, selon disponibilité (généralement facile).' },
+      { icon: '🚗', title: 'Parking gratuit', body: 'Place gratuite devant le logement, plus stationnement libre dans la rue si besoin.' },
       { icon: '🏠', title: 'Maison de ville', body: 'Répartie sur plusieurs niveaux avec escaliers (non adaptée PMR).' },
-      { icon: '🔕', title: 'Quartier calme', body: 'Fêtes et nuisances sonores non autorisées, par respect du voisinage.' },
+      { icon: '🔕', title: 'Quartier calme', body: 'Fêtes, nuisances sonores et tournages commerciaux ou cinématographiques ne sont pas autorisés, par respect du voisinage et du logement.' },
       { icon: '🚭', title: 'Non-fumeur', body: 'Logement non-fumeur, y compris à l\'intérieur.' },
       { icon: '🌡️', title: 'Chauffage', body: 'Thermostat central réglé à 19°C pour un confort optimal.' },
     ],
@@ -160,11 +166,11 @@ export const fr: Copy = {
     items: [
       {
         q: 'Combien de personnes la Villa Douaisienne peut-elle accueillir ?',
-        a: "La Villa Douaisienne accueille jusqu'à 10 voyageurs répartis dans 5 chambres, avec 2 salles de bain. C'est une location idéale pour les familles nombreuses, les groupes d'amis et les équipes en déplacement professionnel.",
+        a: "La Villa Douaisienne accueille jusqu'à 10 voyageurs répartis dans 5 chambres, avec 2 salles de douche. C'est une location idéale pour les familles nombreuses, les groupes d'amis et les équipes en déplacement professionnel.",
       },
       {
         q: 'Où se trouve exactement la maison à Douai ?',
-        a: "La Villa Douaisienne est située rue du Kiosque, dans un quartier calme et résidentiel de Douai (59500). Un supermarché se trouve juste en face, et la Place d'Armes, le Beffroi et les restaurants du centre-ville sont à moins de 10 minutes à pied. L'adresse exacte et le code d'accès vous sont communiqués après confirmation de votre réservation sur Airbnb.",
+        a: "La Villa Douaisienne est située rue du Kiosque, dans un quartier calme et résidentiel de Douai (59500). Un supermarché, plusieurs commerces et une boulangerie (à 2 minutes à pied) sont à proximité immédiate, et un arrêt du bus gratuit Évéole se trouve à 10 mètres de la porte. La Place d'Armes, le Beffroi et les restaurants du centre-ville sont à moins de 10 minutes à pied. L'adresse exacte et le code d'accès vous sont communiqués après confirmation de votre réservation sur Airbnb.",
       },
       {
         q: "Comment se passe l'arrivée ? À quelle heure ?",
@@ -172,11 +178,11 @@ export const fr: Copy = {
       },
       {
         q: 'Y a-t-il un parking à proximité ?',
-        a: "Le stationnement est gratuit dans la rue, selon disponibilité. Il est généralement facile de trouver une place à proximité immédiate du logement.",
+        a: "Oui : une place gratuite est réservée devant le logement. Si plusieurs voitures sont nécessaires, le stationnement dans la rue alentour est également libre et gratuit.",
       },
       {
         q: 'La Villa Douaisienne convient-elle aux familles avec enfants ?',
-        a: "Oui, la maison est pensée pour les familles : 5 chambres réparties sur plusieurs niveaux, 2 salles de bain, grande table à manger, terrasse privée clôturée et cour pour les enfants. À noter : la maison est sur plusieurs niveaux avec escaliers, ce qui peut ne pas convenir aux très jeunes enfants ou aux personnes à mobilité réduite.",
+        a: "Oui, la maison est pensée pour les familles : 5 chambres réparties sur plusieurs niveaux, 2 salles de douche, grande table à manger, terrasse privée clôturée et cour pour les enfants. Deux lits bébé et une baignoire bébé sont également disponibles. À noter : la maison est sur plusieurs niveaux avec escaliers, ce qui peut ne pas convenir aux très jeunes enfants ou aux personnes à mobilité réduite.",
       },
       {
         q: 'Le Wi-Fi permet-il de télétravailler ?',

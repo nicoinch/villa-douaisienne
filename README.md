@@ -1,6 +1,6 @@
 # Villa Douaisienne — site de promotion
 
-Site Astro statique trilingue (FR / EN / NL) pour la location **Villa Douaisienne**, 112 Rue du Kiosque à Douai (59500), avec CTA unique vers l'annonce Airbnb.
+Site Astro statique trilingue (FR / EN / NL) pour la location **Villa Douaisienne**, 112 Rue du Kiosque à Douai (59500) — 5 chambres, 2 salles de douche, jusqu'à 10 voyageurs — avec CTA unique vers l'annonce Airbnb.
 
 ## Aperçu rapide
 

@@ -6,7 +6,7 @@ export const en: Copy = {
   meta: {
     title: 'Villa Douaisienne · 10-guest holiday rental in Douai, France',
     description:
-      "Holiday rental in Douai (northern France): 5-bedroom, 2-bathroom villa that sleeps up to 10. Private terrace, fast Wi-Fi, free parking, self check-in. Ideal for families, groups and business stays. Book on Airbnb.",
+      "Holiday rental in Douai (northern France): 5-bedroom villa with 2 shower rooms, sleeps up to 10. Private terrace, fast Wi-Fi, free parking, self check-in. Ideal for families, groups and business stays. Book on Airbnb.",
     ogAlt: 'Dining room of Villa Douaisienne with a table for eight',
   },
   nav: {
@@ -35,7 +35,7 @@ export const en: Copy = {
     items: [
       { icon: '👥', label: 'Sleeps 10' },
       { icon: '🛏️', label: '5 bedrooms' },
-      { icon: '🚿', label: '2 bathrooms' },
+      { icon: '🚿', label: '2 shower rooms' },
       { icon: '📍', label: 'City centre' },
       { icon: '🌿', label: 'Private terrace' },
       { icon: '📶', label: 'Fast Wi-Fi' },
@@ -46,7 +46,7 @@ export const en: Copy = {
     title: 'Welcome to Villa Douaisienne',
     paragraphs: [
       "In the heart of Douai, Villa Douaisienne is a charming, light-filled townhouse designed for groups, families and stays with friends.",
-      "With 5 bedrooms, 2 bathrooms and a private terrace, it comfortably sleeps up to 10 guests. Shops, restaurants, cafés and historic landmarks are all within walking distance.",
+      "With 5 bedrooms, 2 shower rooms and a private terrace, it comfortably sleeps up to 10 guests. Shops, restaurants, cafés and historic landmarks are all within walking distance.",
       "Whether you're planning a weekend with friends, a family stay or a business trip, Villa Douaisienne offers the perfect balance of location, comfort and calm — a true home away from home in Douai.",
     ],
     bullets: [
@@ -74,12 +74,13 @@ export const en: Copy = {
     eyebrow: 'Amenities',
     title: 'Everything you need to feel at home',
     groups: [
-      { title: 'Bedroom & linen', items: ['Washing machine', 'Bed linen provided', 'Hangers', 'Drying rack', 'Blackout blinds', 'Wardrobe / storage'] },
-      { title: 'Bathroom', items: ['Hair dryer', 'Hot water', '2 bathrooms'] },
-      { title: 'Kitchen & dining', items: ['Fully-equipped kitchen', 'Oven & hob', 'Microwave', 'Dishwasher', 'Fridge', 'Espresso machine', 'Electric kettle', 'Dishes & cutlery', 'Wine glasses', 'Dining table'] },
+      { title: 'Bedroom & linen', items: ['Bed linen provided', 'Hangers', 'Blackout curtains', 'Wardrobe / storage', 'Desk and chair'] },
+      { title: 'Babies & children', items: ['2 baby cots', 'Baby bathtub'] },
+      { title: 'Shower room', items: ['Hair dryer', 'Hot water', '2 shower rooms'] },
+      { title: 'Kitchen & dining', items: ['Fully-equipped kitchen', 'Oven & hob', 'Microwave', 'Dishwasher', 'Fridge', 'Washer-dryer', 'Espresso machine', 'Filter coffee maker', 'Electric kettle', 'Toaster', 'Dishes & cutlery', 'Water, wine, champagne & beer glasses', 'Dining table'] },
       { title: 'Connectivity & entertainment', items: ['Fast Wi-Fi', 'Dedicated workspace', 'Television'] },
       { title: 'Outdoor', items: ['Private fenced terrace & courtyard', 'Outdoor furniture', 'Outdoor dining area'] },
-      { title: 'Access & parking', items: ['Self check-in with keypad', 'Private entrance', 'Free street parking', 'Launderette nearby'] },
+      { title: 'Access & parking', items: ['Self check-in with keypad', 'Private entrance', 'Free parking space in front of the house', 'Free street parking', 'Free Évéole bus stop 10 m away', 'Launderette nearby'] },
       { title: 'Comfort', items: ['Central heating (19°C thermostat)', 'Long-term stays allowed (28+ days)'] },
     ],
   },
@@ -96,9 +97,11 @@ export const en: Copy = {
     eyebrow: 'Location',
     title: 'Rue du Kiosque, Douai',
     intro:
-      "Villa Douaisienne sits on Rue du Kiosque in a quiet residential area of Douai, with a supermarket directly across the street. Place d'Armes, the belfry and the city-centre restaurants are less than ten minutes' walk away. The full address and access code are shared once your booking is confirmed.",
+      "Villa Douaisienne sits on Rue du Kiosque in a quiet residential area of Douai, with a supermarket, several shops and a bakery (2 min walk) just moments away. A free Évéole city bus stop is 10 metres from the door, making the centre accessible without a car. Place d'Armes, the belfry and the city-centre restaurants are less than ten minutes' walk away. The full address and access code are shared once your booking is confirmed.",
     pois: [
-      { label: 'Supermarket (across the street)', distance: '< 1 min walk' },
+      { label: 'Supermarket & shops (across the street)', distance: '< 1 min walk' },
+      { label: 'Free Évéole bus stop', distance: '10 m from the door' },
+      { label: 'Bakery', distance: '2 min walk' },
       { label: "Place d'Armes & restaurants", distance: '9 min walk' },
       { label: 'Douai Belfry (UNESCO)', distance: '10 min walk' },
       { label: 'Douai train station', distance: '22 min walk' },
@@ -112,9 +115,9 @@ export const en: Copy = {
     title: 'A stay without surprises',
     items: [
       { icon: '🔐', title: 'Self check-in', body: 'Keypad entry for check-in & check-out within the times shown on the Airbnb listing.' },
-      { icon: '🚗', title: 'Free parking', body: 'Free street parking nearby (usually easy to find).' },
+      { icon: '🚗', title: 'Free parking', body: 'A free parking space is reserved in front of the house, plus free street parking nearby if you need more.' },
       { icon: '🏠', title: 'Townhouse', body: 'Multi-level home with stairs (not suitable for reduced mobility).' },
-      { icon: '🔕', title: 'Quiet area', body: 'Parties and noise disturbances are not allowed, out of respect for neighbours.' },
+      { icon: '🔕', title: 'Quiet area', body: 'Parties, noise disturbances and commercial or film shoots are not allowed, out of respect for neighbours and the home.' },
       { icon: '🚭', title: 'Non-smoking', body: 'Non-smoking throughout, including indoors.' },
       { icon: '🌡️', title: 'Heating', body: 'Central thermostat set to 19°C for optimal comfort.' },
     ],
@@ -126,11 +129,11 @@ export const en: Copy = {
     items: [
       {
         q: 'How many guests can Villa Douaisienne host?',
-        a: 'Villa Douaisienne sleeps up to 10 guests across 5 bedrooms and 2 bathrooms. It is ideal for large families, groups of friends and business teams travelling together.',
+        a: 'Villa Douaisienne sleeps up to 10 guests across 5 bedrooms and 2 shower rooms. It is ideal for large families, groups of friends and business teams travelling together.',
       },
       {
         q: 'Where exactly is the house located in Douai?',
-        a: 'Villa Douaisienne is on Rue du Kiosque, in a quiet residential area of Douai (postcode 59500). A supermarket is directly across the street, and Place d\'Armes, the belfry and the city-centre restaurants are less than a ten-minute walk away. The full address and access code are shared once your Airbnb booking is confirmed.',
+        a: 'Villa Douaisienne is on Rue du Kiosque, in a quiet residential area of Douai (postcode 59500). A supermarket, several shops and a bakery (2 min walk) are within easy reach, and a free Évéole city bus stop is only 10 m from the door. Place d\'Armes, the belfry and the city-centre restaurants are less than a ten-minute walk away. The full address and access code are shared once your Airbnb booking is confirmed.',
       },
       {
         q: 'How does check-in work and what are the times?',
@@ -138,11 +141,11 @@ export const en: Copy = {
       },
       {
         q: 'Is there parking nearby?',
-        a: 'Free street parking is available near the house, subject to availability. It is usually easy to find a spot close by.',
+        a: 'Yes: a free parking space is reserved in front of the house. For additional vehicles, free street parking is available on the surrounding streets.',
       },
       {
         q: 'Is Villa Douaisienne suitable for families with children?',
-        a: 'Yes. With 5 bedrooms across several floors, 2 bathrooms, a large dining table, a private fenced terrace and courtyard, it is well suited to families. Please note the house has stairs between floors, which may not be suitable for very young children or guests with reduced mobility.',
+        a: 'Yes. With 5 bedrooms across several floors, 2 shower rooms, a large dining table, a private fenced terrace and courtyard, it is well suited to families. Two baby cots and a baby bathtub are also available. Please note the house has stairs between floors, which may not be suitable for very young children or guests with reduced mobility.',
       },
       {
         q: 'Is the Wi-Fi fast enough for remote work?',
