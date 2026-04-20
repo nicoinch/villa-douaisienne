@@ -1,0 +1,44 @@
+---
+import { copy, ALL_LOCALES, localeHref, AIRBNB_URL } from '../content/copy';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+<header class="sticky top-0 z-40 backdrop-blur-md bg-[color:var(--color-cream)]/80 border-b border-[color:var(--color-cream-dark)]">
+  <nav class="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between gap-4">
+    <a href={localeHref(locale, '/')} class="flex items-center gap-2 font-[family-name:var(--font-display)] text-lg font-medium">
+      <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[color:var(--color-terracotta)] text-[color:var(--color-cream)] text-sm font-semibold">VD</span>
+      <span>{t.nav.brand}</span>
+    </a>
+
+    <ul class="hidden lg:flex items-center gap-8 text-sm">
+      {t.nav.links.map((link) => (
+        <li><a href={link.href} class="hover:text-[color:var(--color-terracotta)] transition-colors">{link.label}</a></li>
+      ))}
+    </ul>
+
+    <div class="flex items-center gap-3">
+      <div class="hidden md:flex items-center text-xs gap-1 text-[color:var(--color-charcoal-soft)]">
+        {ALL_LOCALES.map((l, i) => (
+          <>
+            <a
+              href={localeHref(l, '/')}
+              class:list={[
+                'px-1.5 py-0.5 rounded uppercase tracking-wider',
+                l === locale ? 'text-[color:var(--color-charcoal)] font-semibold' : 'hover:text-[color:var(--color-terracotta)]',
+              ]}
+              aria-current={l === locale ? 'page' : undefined}
+            >{l}</a>
+            {i < ALL_LOCALES.length - 1 && <span aria-hidden="true">·</span>}
+          </>
+        ))}
+      </div>
+      <a href={AIRBNB_URL} target="_blank" rel="noopener" class="btn-primary text-sm py-2 px-4">
+        {t.nav.cta}
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </nav>
+</header>

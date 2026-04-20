@@ -1,0 +1,163 @@
+---
+import { copy } from '../content/copy';
+import { PHOTOS } from '../content/photos';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+
+const categories: Array<{ key: 'all' | 'bedrooms' | 'living' | 'kitchen' | 'outdoor'; label: string }> = [
+  { key: 'all', label: t.gallery.categories.all },
+  { key: 'bedrooms', label: t.gallery.categories.bedrooms },
+  { key: 'living', label: t.gallery.categories.living },
+  { key: 'kitchen', label: t.gallery.categories.kitchen },
+  { key: 'outdoor', label: t.gallery.categories.outdoor },
+];
+
+const photos = PHOTOS.map((p, i) => ({ ...p, index: i }));
+---
+<section id="galerie" class="section">
+  <div class="fade-up max-w-2xl">
+    <span class="eyebrow">{t.gallery.eyebrow}</span>
+    <h2 class="mt-3">{t.gallery.title}</h2>
+    <p class="mt-4">{t.gallery.intro}</p>
+  </div>
+
+  <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label={t.gallery.eyebrow}>
+    {categories.map((c, i) => (
+      <button
+        type="button"
+        role="tab"
+        data-filter={c.key}
+        aria-selected={i === 0 ? 'true' : 'false'}
+        class="gallery-filter px-4 py-2 rounded-full text-sm font-medium border border-[color:var(--color-cream-dark)] hover:border-[color:var(--color-terracotta)] transition-colors data-[active=true]:bg-[color:var(--color-charcoal)] data-[active=true]:text-[color:var(--color-cream)] data-[active=true]:border-transparent"
+        data-active={i === 0 ? 'true' : 'false'}
+      >{c.label}</button>
+    ))}
+  </div>
+
+  <div
+    id="gallery-grid"
+    class="mt-8 grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4"
+    data-alt-next={t.gallery.lightbox.next}
+    data-alt-prev={t.gallery.lightbox.prev}
+    data-alt-close={t.gallery.lightbox.close}
+  >
+    {photos.map((p, i) => (
+      <button
+        type="button"
+        class="gallery-item group relative aspect-[4/3] overflow-hidden rounded-2xl shadow-[var(--shadow-soft)] ring-1 ring-[color:var(--color-cream-dark)] focus-visible:ring-2 focus-visible:ring-[color:var(--color-terracotta)]"
+        data-category={p.category}
+        data-index={i}
+        data-src={p.src}
+        data-alt={p.alt[locale]}
+      >
+        <img
+          src={p.src}
+          alt={p.alt[locale]}
+          width="800"
+          height="600"
+          loading="lazy"
+          decoding="async"
+          class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          onerror="this.onerror=null;this.src='/photos/placeholder.svg';"
+        />
+      </button>
+    ))}
+  </div>
+</section>
+
+<div
+  id="lightbox"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-[color:var(--color-charcoal)]/90 p-4"
+  role="dialog"
+  aria-modal="true"
+  aria-hidden="true"
+>
+  <button type="button" data-lightbox-close class="absolute top-4 right-4 h-10 w-10 rounded-full bg-[color:var(--color-cream)]/10 text-[color:var(--color-cream)] hover:bg-[color:var(--color-cream)]/20 transition-colors">
+    <span class="sr-only">{t.gallery.lightbox.close}</span>
+    <span aria-hidden="true" class="text-2xl leading-none">×</span>
+  </button>
+  <button type="button" data-lightbox-prev class="absolute left-4 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full bg-[color:var(--color-cream)]/10 text-[color:var(--color-cream)] hover:bg-[color:var(--color-cream)]/20 transition-colors">
+    <span class="sr-only">{t.gallery.lightbox.prev}</span>
+    <span aria-hidden="true" class="text-2xl leading-none">‹</span>
+  </button>
+  <button type="button" data-lightbox-next class="absolute right-4 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full bg-[color:var(--color-cream)]/10 text-[color:var(--color-cream)] hover:bg-[color:var(--color-cream)]/20 transition-colors">
+    <span class="sr-only">{t.gallery.lightbox.next}</span>
+    <span aria-hidden="true" class="text-2xl leading-none">›</span>
+  </button>
+  <img id="lightbox-img" src="" alt="" class="max-h-[90vh] max-w-[90vw] object-contain rounded-xl shadow-[var(--shadow-lift)]" />
+</div>
+
+<script>
+  const grid = document.getElementById('gallery-grid');
+  if (grid) {
+    const items = Array.from(grid.querySelectorAll<HTMLButtonElement>('.gallery-item'));
+    const filters = document.querySelectorAll<HTMLButtonElement>('.gallery-filter');
+
+    filters.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter ?? 'all';
+        filters.forEach((b) => {
+          const active = b === btn;
+          b.dataset.active = String(active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        items.forEach((item) => {
+          const category = item.dataset.category ?? '';
+          const visible = filter === 'all' || filter === category;
+          item.style.display = visible ? '' : 'none';
+        });
+      });
+    });
+
+    const lightbox = document.getElementById('lightbox') as HTMLElement | null;
+    const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
+    if (lightbox && lightboxImg) {
+      let currentIndex = 0;
+      const getVisible = () => items.filter((i) => i.style.display !== 'none');
+
+      const show = (idx: number) => {
+        const visible = getVisible();
+        if (visible.length === 0) return;
+        currentIndex = ((idx % visible.length) + visible.length) % visible.length;
+        const target = visible[currentIndex];
+        lightboxImg.src = target.dataset.src ?? '';
+        lightboxImg.alt = target.dataset.alt ?? '';
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      };
+      const close = () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      };
+      const next = () => show(currentIndex + 1);
+      const prev = () => show(currentIndex - 1);
+
+      items.forEach((item) => {
+        item.addEventListener('click', () => {
+          const visible = getVisible();
+          const idx = visible.indexOf(item);
+          if (idx >= 0) show(idx);
+        });
+      });
+
+      lightbox.querySelector('[data-lightbox-close]')?.addEventListener('click', close);
+      lightbox.querySelector('[data-lightbox-next]')?.addEventListener('click', next);
+      lightbox.querySelector('[data-lightbox-prev]')?.addEventListener('click', prev);
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) close(); });
+
+      document.addEventListener('keydown', (e) => {
+        if (lightbox.getAttribute('aria-hidden') === 'true') return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowRight') next();
+        if (e.key === 'ArrowLeft') prev();
+      });
+    }
+  }
+</script>

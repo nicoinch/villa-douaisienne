@@ -1,0 +1,30 @@
+---
+import { copy, AIRBNB_URL } from '../content/copy';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+<section class="relative overflow-hidden">
+  <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
+    <div class="relative rounded-3xl overflow-hidden px-8 py-16 md:px-16 md:py-20 bg-[color:var(--color-terracotta)] text-[color:var(--color-cream)] shadow-[var(--shadow-lift)]">
+      <div class="absolute inset-0 opacity-10" aria-hidden="true">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="h-full w-full">
+          <circle cx="180" cy="40" r="80" fill="currentColor"/>
+          <circle cx="20" cy="180" r="60" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="relative flex flex-col md:flex-row md:items-center md:justify-between gap-6 fade-up">
+        <div>
+          <h2 class="text-[color:var(--color-cream)]">{t.finalCta.title}</h2>
+          <p class="mt-3 text-[color:var(--color-cream)]/90 max-w-lg">{t.finalCta.body}</p>
+        </div>
+        <a href={AIRBNB_URL} target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full px-7 py-4 bg-[color:var(--color-cream)] text-[color:var(--color-charcoal)] font-medium shadow-[var(--shadow-soft)] hover:bg-white transition-colors whitespace-nowrap">
+          {t.finalCta.cta}
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

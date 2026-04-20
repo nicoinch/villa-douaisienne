@@ -1,0 +1,43 @@
+---
+import { copy, AIRBNB_URL } from '../content/copy';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+<section id="avis" class="section">
+  <div class="fade-up max-w-2xl">
+    <span class="eyebrow">{t.reviews.eyebrow}</span>
+    <h2 class="mt-3">{t.reviews.title}</h2>
+    <p class="mt-4">{t.reviews.intro}</p>
+  </div>
+
+  <div class="mt-10 grid md:grid-cols-3 gap-6">
+    {t.reviews.quotes.map((r) => (
+      <figure class="flex flex-col bg-[color:var(--color-cream)] rounded-2xl p-7 ring-1 ring-[color:var(--color-cream-dark)] shadow-[var(--shadow-soft)] fade-up">
+        <div class="flex items-center gap-1 text-[color:var(--color-terracotta)] text-lg" aria-label="5/5">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <blockquote class="mt-4 font-[family-name:var(--font-display)] text-lg leading-snug flex-1">
+          <p>« {r.quote} »</p>
+        </blockquote>
+        <figcaption class="mt-5 flex items-center gap-3 text-sm text-[color:var(--color-charcoal-soft)]">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[color:var(--color-warm-wood-light)] text-[color:var(--color-cream)] font-semibold">
+            {r.author.charAt(0)}
+          </span>
+          <span>
+            <span class="block font-medium text-[color:var(--color-charcoal)]">{r.author}</span>
+            <span class="block text-xs">{r.date} · Airbnb</span>
+          </span>
+        </figcaption>
+      </figure>
+    ))}
+  </div>
+
+  <div class="mt-10 flex justify-center fade-up">
+    <a href={AIRBNB_URL} target="_blank" rel="noopener" class="btn-ghost">
+      {t.reviews.seeAll}
+    </a>
+  </div>
+</section>

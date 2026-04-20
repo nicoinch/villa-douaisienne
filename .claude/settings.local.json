@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx astro *)",
+      "Bash(curl -fs -o /dev/null http://127.0.0.1:4321/)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:4321__TRACKED_VAR__)",
+      "Bash(curl -s http://127.0.0.1:4321/)",
+      "Bash(curl -s http://127.0.0.1:4321/en)",
+      "Bash(curl -s http://127.0.0.1:4321/nl)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -s -A \"VillaDouaisienneSite/1.0 \\(dev\\)\" \"https://nominatim.openstreetmap.org/search?q=112+Rue+du+Kiosque%2C+59500+Douai%2C+France&format=json&limit=3&addressdetails=1\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d, indent=2\\)[:1800]\\)\")",
+      "Bash(grep -oE 'AggregateRating.{0,80}' /Users/nicoinch/Workspace/Maman/douaisienne/dist/index.html)"
+    ]
+  }
+}

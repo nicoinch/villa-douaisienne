@@ -1,0 +1,39 @@
+---
+import { copy } from '../content/copy';
+import { PERSONA_PHOTOS } from '../content/photos';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+
+const representatives = [PERSONA_PHOTOS.family, PERSONA_PHOTOS.business, PERSONA_PHOTOS.friends];
+---
+<section class="section">
+  <div class="fade-up max-w-2xl">
+    <span class="eyebrow">{t.personas.eyebrow}</span>
+    <h2 class="mt-3">{t.personas.title}</h2>
+  </div>
+  <div class="mt-10 grid md:grid-cols-3 gap-6">
+    {t.personas.items.map((persona, i) => (
+      <article class="group rounded-3xl overflow-hidden bg-[color:var(--color-cream)] shadow-[var(--shadow-soft)] ring-1 ring-[color:var(--color-cream-dark)] fade-up">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img
+            src={representatives[i].src}
+            alt={representatives[i].alt[locale]}
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.onerror=null;this.src='/photos/placeholder.svg';"
+          />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl">{persona.title}</h3>
+          <p class="mt-3 text-sm text-[color:var(--color-charcoal-soft)]">{persona.body}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

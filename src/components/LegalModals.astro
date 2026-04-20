@@ -1,0 +1,78 @@
+---
+import { copy } from '../content/copy';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+
+const modals = [
+  { id: 'legal-mentions', data: t.legal.mentions },
+  { id: 'legal-privacy', data: t.legal.privacy },
+];
+---
+{modals.map(({ id, data }) => (
+  <dialog
+    id={id}
+    class="legal-modal backdrop:bg-[color:var(--color-charcoal)]/70 backdrop:backdrop-blur-sm rounded-3xl p-0 w-[min(640px,92vw)] max-h-[85vh] bg-[color:var(--color-cream)] text-[color:var(--color-charcoal)] shadow-[var(--shadow-lift)] m-auto"
+    aria-labelledby={`${id}-title`}
+  >
+    <form method="dialog" class="sticky top-0 flex items-center justify-between gap-4 px-6 md:px-8 py-4 bg-[color:var(--color-cream)] border-b border-[color:var(--color-cream-dark)]">
+      <h2 id={`${id}-title`} class="text-xl md:text-2xl m-0">{data.title}</h2>
+      <button
+        type="submit"
+        value="close"
+        class="h-9 w-9 rounded-full bg-[color:var(--color-cream-dark)] hover:bg-[color:var(--color-warm-wood-light)] transition-colors flex items-center justify-center"
+        aria-label={t.legal.close}
+      >
+        <span aria-hidden="true" class="text-xl leading-none">×</span>
+      </button>
+    </form>
+    <div class="px-6 md:px-8 py-6 overflow-y-auto max-h-[calc(85vh-4rem)] space-y-6">
+      {data.blocks.map((b) => (
+        <section>
+          <h3 class="text-base font-semibold m-0 mb-2 font-[family-name:var(--font-body)]">{b.heading}</h3>
+          {b.paragraphs.map((p) => <p class="text-sm text-[color:var(--color-charcoal-soft)] leading-relaxed mt-2">{p}</p>)}
+        </section>
+      ))}
+    </div>
+  </dialog>
+))}
+
+<script>
+  function wireLegalModals() {
+    document.querySelectorAll<HTMLAnchorElement>('a[data-legal-modal]').forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        const id = trigger.dataset.legalModal;
+        if (!id) return;
+        const dialog = document.getElementById(id) as HTMLDialogElement | null;
+        if (dialog && typeof dialog.showModal === 'function') {
+          dialog.showModal();
+          document.body.style.overflow = 'hidden';
+        } else if (dialog) {
+          dialog.setAttribute('open', '');
+        }
+      });
+    });
+    document.querySelectorAll<HTMLDialogElement>('dialog.legal-modal').forEach((d) => {
+      d.addEventListener('close', () => { document.body.style.overflow = ''; });
+      d.addEventListener('click', (e) => {
+        if (e.target === d) d.close();
+      });
+    });
+  }
+  wireLegalModals();
+</script>
+
+<style>
+  dialog.legal-modal { border: none; }
+  dialog.legal-modal[open] { animation: legalFadeIn 180ms ease-out; }
+  @keyframes legalFadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    dialog.legal-modal[open] { animation: none; }
+  }
+</style>

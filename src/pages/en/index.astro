@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Nav from '../../components/Nav.astro';
+import Hero from '../../components/Hero.astro';
+import KeyFacts from '../../components/KeyFacts.astro';
+import About from '../../components/About.astro';
+import Gallery from '../../components/Gallery.astro';
+import Amenities from '../../components/Amenities.astro';
+import Personas from '../../components/Personas.astro';
+import LocationMap from '../../components/LocationMap.astro';
+import GoodToKnow from '../../components/GoodToKnow.astro';
+import Reviews from '../../components/Reviews.astro';
+import Faq from '../../components/Faq.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import Footer from '../../components/Footer.astro';
+import LegalModals from '../../components/LegalModals.astro';
+
+const locale = 'en' as const;
+---
+<Base locale={locale}>
+  <Nav locale={locale} />
+  <main>
+    <Hero locale={locale} />
+    <KeyFacts locale={locale} />
+    <About locale={locale} />
+    <Gallery locale={locale} />
+    <Amenities locale={locale} />
+    <Personas locale={locale} />
+    <LocationMap locale={locale} />
+    <GoodToKnow locale={locale} />
+    <Reviews locale={locale} />
+    <Faq locale={locale} />
+    <CtaBand locale={locale} />
+  </main>
+  <Footer locale={locale} />
+  <LegalModals locale={locale} />
+</Base>

@@ -1,0 +1,44 @@
+---
+import { copy, AIRBNB_URL } from '../content/copy';
+import { HERO_PHOTO } from '../content/photos';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+<section class="relative overflow-hidden" id="main">
+  <div class="mx-auto max-w-6xl px-6 pt-12 pb-16 md:pt-20 md:pb-24 grid md:grid-cols-[1.05fr_1fr] gap-10 md:gap-14 items-center">
+    <div class="fade-up">
+      <span class="eyebrow">{t.hero.eyebrow}</span>
+      <h1 class="mt-4">{t.hero.title}</h1>
+      <p class="mt-4 text-lg text-[color:var(--color-charcoal-soft)] font-medium">{t.hero.subtitle}</p>
+      <p class="mt-6 text-base md:text-lg max-w-lg">{t.hero.lead}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={AIRBNB_URL} target="_blank" rel="noopener" class="btn-primary">
+          {t.hero.primaryCta}
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href={t.hero.secondaryHref} class="btn-ghost">{t.hero.secondaryCta}</a>
+      </div>
+    </div>
+    <div class="relative fade-up">
+      <div class="aspect-[4/5] w-full rounded-3xl overflow-hidden shadow-[var(--shadow-lift)] ring-1 ring-[color:var(--color-cream-dark)]">
+        <img
+          src={HERO_PHOTO.src}
+          alt={HERO_PHOTO.alt[locale]}
+          width="800"
+          height="1000"
+          class="h-full w-full object-cover"
+          fetchpriority="high"
+          decoding="async"
+          onerror="this.onerror=null;this.src='/photos/placeholder.svg';"
+        />
+      </div>
+      <div class="hidden md:block absolute -bottom-6 -left-8 bg-[color:var(--color-cream)] rounded-2xl shadow-[var(--shadow-soft)] px-5 py-4 ring-1 ring-[color:var(--color-cream-dark)]">
+        <p class="text-xs uppercase tracking-[0.2em] text-[color:var(--color-terracotta)] font-semibold">Douai · 59500</p>
+        <p class="mt-1 font-[family-name:var(--font-display)] text-lg">Villa Douaisienne</p>
+      </div>
+    </div>
+  </div>
+</section>

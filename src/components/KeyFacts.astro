@@ -1,0 +1,21 @@
+---
+import { copy } from '../content/copy';
+import type { Locale } from '../content/copy';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+<section class="bg-[color:var(--color-cream-dark)]/40">
+  <div class="mx-auto max-w-6xl px-6 py-10">
+    <h2 class="sr-only">{t.keyFacts.heading}</h2>
+    <ul class="grid grid-cols-3 md:grid-cols-6 gap-4">
+      {t.keyFacts.items.map((item) => (
+        <li class="flex flex-col items-center text-center gap-1 fade-up">
+          <span class="text-2xl" aria-hidden="true">{item.icon}</span>
+          <span class="text-xs md:text-sm font-medium">{item.label}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
