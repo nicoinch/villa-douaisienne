@@ -80,7 +80,7 @@ export const nl: Copy = {
       { title: 'Keuken & eten', items: ['Volledig uitgeruste keuken', 'Oven & kookplaat', 'Magnetron', 'Vaatwasser', 'Koelkast', 'Was-droogcombinatie', 'Espressomachine', 'Filterkoffiezetapparaat', 'Waterkoker', 'Broodrooster', 'Servies & bestek', 'Water-, wijn-, champagne- en bierglazen', 'Eettafel'] },
       { title: 'Connectiviteit & entertainment', items: ['Snelle wifi', 'Aparte werkplek', 'Televisie'] },
       { title: 'Buiten', items: ['Privé omheind terras & binnenplaats', 'Tuinmeubilair', 'Buiten eetruimte'] },
-      { title: 'Toegang & parkeren', items: ['Zelf inchecken met digicode', 'Privé ingang', 'Gratis parkeerplaats voor de woning', 'Gratis parkeren op straat', 'Gratis Évéole-bushalte op 10 m', 'Wasserette in de buurt'] },
+      { title: 'Toegang & parkeren', items: ['Zelf inchecken met digicode', 'Privé ingang', 'Gratis parkeerplaats in de straat', 'Gratis parkeren op straat', 'Gratis Évéole-bushalte op 10 m', 'Wasserette in de buurt'] },
       { title: 'Comfort', items: ['Centrale verwarming (thermostaat 19°C)', 'Langere verblijven toegestaan (28+ dagen)'] },
     ],
   },
@@ -115,7 +115,7 @@ export const nl: Copy = {
     title: 'Een verblijf zonder verrassingen',
     items: [
       { icon: '🔐', title: 'Zelf inchecken', body: 'Check-in & check-out met digicode binnen de tijden op de Airbnb-advertentie.' },
-      { icon: '🚗', title: 'Gratis parkeren', body: 'Een gratis parkeerplaats voor de woning, plus gratis parkeren op straat in de buurt indien nodig.' },
+      { icon: '🚗', title: 'Gratis parkeren', body: 'Een gratis parkeerplaats in de straat, plus gratis parkeren op straat in de buurt indien nodig.' },
       { icon: '🏠', title: 'Stadswoning', body: 'Huis met meerdere verdiepingen en trappen (niet geschikt voor beperkte mobiliteit).' },
       { icon: '🔕', title: 'Rustige buurt', body: 'Feesten, geluidsoverlast en commerciële of film-opnames zijn niet toegestaan, uit respect voor de buren en de woning.' },
       { icon: '🚭', title: 'Rookvrij', body: 'Volledig rookvrij, ook binnen.' },
@@ -141,7 +141,7 @@ export const nl: Copy = {
       },
       {
         q: 'Is er parkeergelegenheid in de buurt?',
-        a: 'Ja: er is een gratis parkeerplaats gereserveerd voor de woning. Voor extra voertuigen is er gratis parkeren op straat in de omliggende straten.',
+        a: 'Ja: er is een gratis parkeerplaats in de straat. Voor extra voertuigen is er gratis parkeren op straat in de omliggende straten.',
       },
       {
         q: 'Is Villa Douaisienne geschikt voor gezinnen met kinderen?',

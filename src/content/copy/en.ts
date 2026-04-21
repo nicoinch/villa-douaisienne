@@ -80,7 +80,7 @@ export const en: Copy = {
       { title: 'Kitchen & dining', items: ['Fully-equipped kitchen', 'Oven & hob', 'Microwave', 'Dishwasher', 'Fridge', 'Washer-dryer', 'Espresso machine', 'Filter coffee maker', 'Electric kettle', 'Toaster', 'Dishes & cutlery', 'Water, wine, champagne & beer glasses', 'Dining table'] },
       { title: 'Connectivity & entertainment', items: ['Fast Wi-Fi', 'Dedicated workspace', 'Television'] },
       { title: 'Outdoor', items: ['Private fenced terrace & courtyard', 'Outdoor furniture', 'Outdoor dining area'] },
-      { title: 'Access & parking', items: ['Self check-in with keypad', 'Private entrance', 'Free parking space in front of the house', 'Free street parking', 'Free Évéole bus stop 10 m away', 'Launderette nearby'] },
+      { title: 'Access & parking', items: ['Self check-in with keypad', 'Private entrance', 'Free parking space in the street', 'Free street parking', 'Free Évéole bus stop 10 m away', 'Launderette nearby'] },
       { title: 'Comfort', items: ['Central heating (19°C thermostat)', 'Long-term stays allowed (28+ days)'] },
     ],
   },
@@ -115,7 +115,7 @@ export const en: Copy = {
     title: 'A stay without surprises',
     items: [
       { icon: '🔐', title: 'Self check-in', body: 'Keypad entry for check-in & check-out within the times shown on the Airbnb listing.' },
-      { icon: '🚗', title: 'Free parking', body: 'A free parking space is reserved in front of the house, plus free street parking nearby if you need more.' },
+      { icon: '🚗', title: 'Free parking', body: 'A free parking space in the street, plus free street parking nearby if you need more.' },
       { icon: '🏠', title: 'Townhouse', body: 'Multi-level home with stairs (not suitable for reduced mobility).' },
       { icon: '🔕', title: 'Quiet area', body: 'Parties, noise disturbances and commercial or film shoots are not allowed, out of respect for neighbours and the home.' },
       { icon: '🚭', title: 'Non-smoking', body: 'Non-smoking throughout, including indoors.' },
@@ -141,7 +141,7 @@ export const en: Copy = {
       },
       {
         q: 'Is there parking nearby?',
-        a: 'Yes: a free parking space is reserved in front of the house. For additional vehicles, free street parking is available on the surrounding streets.',
+        a: 'Yes: a free parking space is available in the street. For additional vehicles, free street parking is available on the surrounding streets.',
       },
       {
         q: 'Is Villa Douaisienne suitable for families with children?',

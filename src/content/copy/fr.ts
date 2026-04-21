@@ -104,7 +104,7 @@ export const fr: Copy = {
       },
       {
         title: 'Accès & stationnement',
-        items: ['Arrivée autonome par digicode', 'Entrée privée', 'Place gratuite devant le logement', 'Stationnement libre dans la rue', 'Bus gratuit Évéole à 10 m', 'Laverie automatique à proximité'],
+        items: ['Arrivée autonome par digicode', 'Entrée privée', 'Place gratuite dans la rue', 'Stationnement libre dans la rue', 'Bus gratuit Évéole à 10 m', 'Laverie automatique à proximité'],
       },
       {
         title: 'Confort',
@@ -152,7 +152,7 @@ export const fr: Copy = {
     title: 'Votre séjour en toute sérénité',
     items: [
       { icon: '🔐', title: 'Arrivée autonome', body: 'Check-in & check-out par digicode, aux horaires de l\'annonce Airbnb.' },
-      { icon: '🚗', title: 'Parking gratuit', body: 'Place gratuite devant le logement, plus stationnement libre dans la rue si besoin.' },
+      { icon: '🚗', title: 'Parking gratuit', body: 'Place gratuite dans la rue, plus stationnement libre dans la rue si besoin.' },
       { icon: '🏠', title: 'Maison de ville', body: 'Répartie sur plusieurs niveaux avec escaliers (non adaptée PMR).' },
       { icon: '🔕', title: 'Quartier calme', body: 'Fêtes, nuisances sonores et tournages commerciaux ou cinématographiques ne sont pas autorisés, par respect du voisinage et du logement.' },
       { icon: '🚭', title: 'Non-fumeur', body: 'Logement non-fumeur, y compris à l\'intérieur.' },
@@ -178,7 +178,7 @@ export const fr: Copy = {
       },
       {
         q: 'Y a-t-il un parking à proximité ?',
-        a: "Oui : une place gratuite est réservée devant le logement. Si plusieurs voitures sont nécessaires, le stationnement dans la rue alentour est également libre et gratuit.",
+        a: "Oui : une place gratuite est disponible dans la rue. Si plusieurs voitures sont nécessaires, le stationnement dans la rue alentour est également libre et gratuit.",
       },
       {
         q: 'La Villa Douaisienne convient-elle aux familles avec enfants ?',
